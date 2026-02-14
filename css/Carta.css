@@ -1,0 +1,61 @@
+.contenedor{
+    text-align: center;
+    padding: 10px 20px;
+}
+.titulo{
+    text-align: center;
+    padding: 30px 30px;
+    background-color: #f6f6f6ca;
+    color: rgb(0, 0, 0);
+    text-shadow: 2px 2px 4px rgba(222, 75, 75, 0.5);
+    border-radius: 18px;
+    margin: 10px 60px;
+}
+.carta{
+    background-color: #f6f6f6ca;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin: 10px 60px;
+    font-size: 20px;
+    text-align: justify;
+    line-height: 1.5;
+}
+.Botones{
+    margin-top: 20px;
+}
+#C, #G {
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;   
+    border-radius: 5px;
+    cursor: pointer;        
+    margin: 0 10px;
+}
+#C{
+    background: linear-gradient(to right, #ddb0e2, #bee0e1);    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 30px;
+    color: rgb(18, 1, 22);
+    font-weight: bold;
+    transition: all .7s ease;
+    cursor: pointer;
+    text-align: left;
+    container: left;
+}
+#G{
+    background: linear-gradient(to right, #ddb0e2, #bee0e1);    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 30px;
+    color: rgb(18, 1, 22);    
+    font-weight: bold;
+    transition: all .7s ease;
+    cursor: pointer;
+    text-align: left;
+    container: left;
+}
+#C:hover, #G:hover{
+    background: linear-gradient(to right, #a585e1, #ddb0e2);
+    color: rgb(18, 1, 22);
+    transition: all .7s ease;
+}

@@ -1,0 +1,76 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    /* Example translucent tulip background - replace with your image */
+    background-image: url('/IMG/Fondo.jpg');
+}
+
+.container {
+    text-align: center;
+    padding: 10px 20px;
+}
+
+.card {
+    background-color: #f6f6f694;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin: 10px 60px;
+}
+
+.buttons {
+    margin-top: 20px;
+}
+
+#yesButton, #noButton {
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 0 10px;
+}
+
+/* Style for the "Yes" button */
+#yesButton {
+    background-color: pink; /* Pink */
+    color: rgb(0, 0, 0);
+    text-decoration: none; /* Remove underline from link */
+    transition: all .7s ease;
+    border-radius: 30px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#noButton {
+    background-color: #b62525d1;
+    color: black;
+    position: relative; /* Important for moving the button */
+    border-radius: 30px;
+    padding: 0.8rem 0.5rem;
+    font-weight: bold;
+
+}
+
+#yesOptions {
+    margin-top: 20px;
+}
+
+.encabezado {
+    text-align: center;
+    padding: 30px 30px;
+    background-color: rgba(189, 155, 189, 0.284);
+    color: rgb(0, 0, 0);
+    text-shadow: 2px 2px 4px rgba(231, 28, 28, 0.5);
+    border-radius: 18px;
+    margin: 10px 60px;
+}
+.card p {
+    font-size: 18px;
+    line-height: 1.5;
+    font-family: cursive;
+}
